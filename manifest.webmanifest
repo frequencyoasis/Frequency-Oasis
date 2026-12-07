@@ -1,0 +1,21 @@
+{
+  "name": "Frequency Oasis",
+  "short_name": "Oasis",
+  "description": "Audio tools from Frequency Oasis: drum bus control, vocal repair, surgical reverb, piano EQ and free starting material. Order by EFT or WhatsApp.",
+  "id": "./",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "display_override": ["standalone", "minimal-ui", "browser"],
+  "orientation": "portrait-primary",
+  "background_color": "#10140e",
+  "theme_color": "#10140e",
+  "categories": ["music", "shopping", "productivity"],
+  "lang": "en",
+  "dir": "ltr",
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}

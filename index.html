@@ -1,0 +1,222 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>Frequency Oasis — sonic engineering</title>
+    <meta
+      name="description"
+      content="57 audio tools from Smokey Eye Beats: drum surgery, vocal repair, surgical reverb, instrument EQ, distortion and sample packs. Made in Durban, sharpened in Pretoria."
+    />
+    <meta name="theme-color" content="#10140e" />
+    <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
+    <link rel="apple-touch-icon" href="./apple-touch-icon.png" />
+    <link rel="manifest" href="./manifest.webmanifest" />
+
+    <!-- Link preview. WhatsApp, Instagram DMs, Facebook and Google read these, so a
+         shared link shows the brand card, not a bare URL. -->
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Frequency Oasis" />
+    <meta property="og:title" content="Frequency Oasis — 57 audio tools, one job each" />
+    <meta
+      property="og:description"
+      content="57 VSTs, drum tools and sample packs from Smokey Eye Beats. Drum surgery, vocal repair, reverb, EQ, distortion and raw beats. Order by WhatsApp or email, pay by EFT."
+    />
+    <meta property="og:image" content="./og-cover.jpg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Frequency Oasis — 57 audio tools, one job each" />
+    <meta name="twitter:description" content="57 VSTs, drum tools and sample packs. Drum surgery, vocal repair, reverb, EQ, distortion and raw beats." />
+    <meta name="twitter:image" content="./og-cover.jpg" />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <a class="skip" href="#catalogue">Skip to catalogue</a>
+
+    <header class="top">
+      <a class="wordmark" href="./" aria-label="Frequency Oasis home">
+        <svg viewBox="0 0 32 32" width="24" height="24" aria-hidden="true">
+          <path d="M2 22 L9 22 L13 9 L19 27 L24 15 L30 15" fill="none" stroke="currentColor" stroke-width="2.4" />
+        </svg>
+        <span>Frequency Oasis<em>audio tools · pretoria</em></span>
+      </a>
+      <nav class="top-nav" aria-label="Site">
+        <a href="#catalogue">Catalogue</a>
+        <a href="#how">How buying works</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <a class="btn small" id="top-gumroad" href="#" target="_blank" rel="noopener">
+        <span>Gumroad</span>
+      </a>
+      <a class="btn small ghost" id="top-wa" href="#contact">
+        <span>WhatsApp</span>
+      </a>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div class="hero-main">
+          <p class="kicker">Frequency Oasis</p>
+          <h1>Tools that solve<br />one problem<br />properly.</h1>
+          <p class="lede" id="site-blurb"></p>
+          <div class="hero-actions">
+            <a class="btn" href="#catalogue">See the catalogue</a>
+            <a class="link" href="#how">
+              How buying works <span aria-hidden="true">→</span>
+            </a>
+          </div>
+        </div>
+        <aside class="hero-side">
+          <div class="panel">
+            <h2>How an order works</h2>
+            <ol class="steps">
+              <li><b>Pick a unit.</b> Send the name on WhatsApp or email.</li>
+              <li><b>Pay by EFT.</b> You get banking details and an invoice.</li>
+              <li><b>Get the files.</b> Download link once the transfer clears.</li>
+            </ol>
+            <p class="fine">No card needed. No marketplace account. Your details stay between us.</p>
+          </div>
+          <div class="panel stat-panel">
+            <div><strong id="stat-count">–</strong><span>units in the catalogue</span></div>
+            <div><strong id="stat-free">–</strong><span>free to download</span></div>
+            <div><strong>ZA</strong><span>built and supported locally</span></div>
+          </div>
+        </aside>
+      </section>
+
+      <section class="catalogue" id="catalogue">
+        <div class="section-head">
+          <h2>The catalogue</h2>
+          <p class="section-count" id="result-count" aria-live="polite">–</p>
+        </div>
+
+        <div class="catalogue-tools">
+          <label class="search">
+            <svg viewBox="0 0 20 20" aria-hidden="true">
+              <circle cx="8.5" cy="8.5" r="5.5" fill="none" stroke="currentColor" stroke-width="1.8" />
+              <path d="M12.8 12.8 17 17" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" />
+            </svg>
+            <input
+              id="search"
+              type="search"
+              placeholder="Search by name, job or category"
+              autocomplete="off"
+              aria-label="Search the catalogue"
+            />
+          </label>
+          <div class="filters" id="filters" role="group" aria-label="Filter by category"></div>
+        </div>
+
+        <div class="grid" id="grid"></div>
+        <p class="empty" id="empty" hidden>Nothing matches that yet.</p>
+      </section>
+
+      <section class="how" id="how">
+        <h2>Buying without a middleman</h2>
+        <div class="how-grid">
+          <article>
+            <h3>You pay by EFT</h3>
+            <p>
+              South African bank transfer, or Capitec Pay. No card details, no processor taking a
+              cut, no account to create on a platform that might change its rules next year.
+            </p>
+          </article>
+          <article>
+            <h3>You get files, not a licence server</h3>
+            <p>
+              Downloads are direct. When a unit is updated you get the new build by the same route
+              you bought it — send a message and it is resent.
+            </p>
+          </article>
+          <article>
+            <h3>You talk to the person who made it</h3>
+            <p>
+              Support goes to the same inbox the tools come from. If something does not work in
+              your DAW, that gets answered directly.
+            </p>
+          </article>
+        </div>
+        <p class="how-note">
+          Outside South Africa? Message first — international payment is arranged case by case.
+        </p>
+      </section>
+
+      <section class="contact" id="contact">
+        <div class="contact-main">
+          <h2>Order or ask a question</h2>
+          <p>
+            Send the product name and your DAW. You will get a reply with banking details and the
+            download route. The free edition needs no payment — the Gumroad link takes it directly.
+          </p>
+          <div class="contact-actions">
+            <a class="btn" id="contact-wa" href="#">WhatsApp <span id="wa-number"></span></a>
+            <a class="btn ghost" id="contact-mail" href="#">Email</a>
+          </div>
+        </div>
+        <dl class="contact-meta">
+          <div><dt>Based</dt><dd id="site-city"></dd></div>
+          <div><dt>Orders</dt><dd id="site-email"></dd></div>
+          <div><dt>WhatsApp</dt><dd id="site-wa"></dd></div>
+        </dl>
+      </section>
+
+      <section class="group" id="group">
+        <h2>The group</h2>
+        <p class="group-note">Three companies, three inboxes. Write to the one that fits.</p>
+        <ul class="group-list" id="group-list"></ul>
+      </section>
+    </main>
+
+    <footer class="foot">
+      <div class="foot-brand">
+        <span>Frequency Oasis</span>
+        <em>Sonic engineering from the pressure zones.</em>
+      </div>
+      <p>
+        Part of the Frequency Oasis group — audio tools, Audio Hospital mixing and repair, and
+        PixelProTech Solutions field engineering. Each company has its own contact address.
+      </p>
+      <span class="foot-note" id="foot-note">Prices in US dollars. E&amp;OE.</span>
+    </footer>
+
+    <div class="order-sheet" id="order-sheet" hidden aria-hidden="true">
+      <div class="sheet-backdrop" data-close></div>
+      <div class="sheet" role="dialog" aria-modal="true" aria-labelledby="sheet-title">
+        <button class="sheet-close" data-close aria-label="Close">×</button>
+        <p class="kicker">Order request</p>
+        <h2 id="sheet-title"></h2>
+        <p class="sheet-price" id="sheet-price"></p>
+        <div class="sheet-desc" id="sheet-desc" hidden></div>
+        <label>
+          <span>Your name</span>
+          <input id="order-name" autocomplete="name" placeholder="Name" />
+        </label>
+        <label>
+          <span>DAW and format</span>
+          <input id="order-daw" placeholder="e.g. FL Studio, Windows" />
+        </label>
+        <label>
+          <span>Anything else</span>
+          <textarea id="order-note" rows="2" placeholder="Optional"></textarea>
+        </label>
+        <div class="sheet-actions">
+          <button class="btn" id="order-send">Send on WhatsApp</button>
+          <button class="btn ghost" id="order-mail">Send by email</button>
+        </div>
+        <button class="sheet-share" id="sheet-share" type="button">Copy link to this product</button>
+        <a class="sheet-buy" id="sheet-buy" href="#" target="_blank" rel="noopener" hidden>
+          Or check out on Gumroad <span aria-hidden="true">↗</span>
+        </a>
+        <p class="fine">Opens your own WhatsApp with the message ready. Nothing is sent automatically.</p>
+      </div>
+    </div>
+
+    <script type="module" src="./app.js"></script>
+    <script>
+      if ("serviceWorker" in navigator && location.protocol.startsWith("http")) {
+        window.addEventListener("load", () => navigator.serviceWorker.register("./sw.js").catch(() => {}));
+      }
+    </script>
+  </body>
+</html>
