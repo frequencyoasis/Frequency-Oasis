@@ -1,5 +1,5 @@
 /* Frequency Oasis store — offline shell. Everything is relative. */
-const VERSION = "frequency-oasis-store-v5";
+const VERSION = "frequency-oasis-store-v6";
 const SHELL = `${VERSION}-shell`;
 
 const PRECACHE = [

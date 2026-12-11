@@ -29,8 +29,10 @@ export const SITE = {
   // Contact routes. Each company keeps its own inbox — this store sells
   // Frequency Oasis tools, so orders land in the Frequency Oasis mailbox.
   email: "frequencyoasis@astermail.org",
-  whatsapp: "27651971461", // +27 65 197 1461 — confirm this is the Frequency Oasis line
-  whatsappDisplay: "065 197 1461",
+  // Current line. The previous number (065 197 1461) was banned by WhatsApp over
+  // cash-send disputes and must not come back.
+  whatsapp: "27754470459", // +27 75 447 0459
+  whatsappDisplay: "075 447 0459",
   city: "Pretoria, South Africa",
   currency: "USD",
   // Sister companies, each with its own address.
